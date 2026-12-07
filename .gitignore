@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment & secrets
+.env
+*.secret
+
+# Data & large local files (uncomment specific files if you want to commit small samples)
+data/raw/*.csv
+data/raw/*.xlsx
+data/processed/*.csv
+*.db
+*.sqlite
+*.sqlite3
+
+# Models
+models/*.pkl
+models/*.joblib
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
