@@ -22,7 +22,7 @@ An end-to-end Data Science & Machine Learning football scouting platform built p
 ## Roadmap Progress
 - [x] Phase 0 — Environment & Project Foundation
 - [x] Phase 1 — Data Acquisition & Understanding
-- [ ] Phase 2 — Data Cleaning & Preprocessing
+- [x] Phase 2 — Data Cleaning & Preprocessing
 - [ ] Phase 3 — Exploratory Data Analysis (EDA)
 - [ ] Phase 4 — SQL & Database Management
 - [ ] Phase 5 — Feature Engineering & Football Metrics
