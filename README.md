@@ -20,8 +20,8 @@ An end-to-end Data Science & Machine Learning football scouting platform built p
 - `models/` — Saved ML models and scalers
 
 ## Roadmap Progress
-- [ ] Phase 0 — Environment & Project Foundation
-- [ ] Phase 1 — Data Acquisition & Understanding
+- [x] Phase 0 — Environment & Project Foundation
+- [x] Phase 1 — Data Acquisition & Understanding
 - [ ] Phase 2 — Data Cleaning & Preprocessing
 - [ ] Phase 3 — Exploratory Data Analysis (EDA)
 - [ ] Phase 4 — SQL & Database Management
